@@ -1,0 +1,6 @@
+{
+  "name": "FACE O' SPORTS",
+  "description": "Le média sportif Havrais — Là où la passion s'exprime. Une plateforme dédiée à valoriser les sportifs, anciens sportifs, talents du moment, clubs et passionnés du Havre et de ses alentours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
